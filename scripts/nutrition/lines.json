@@ -2438,11 +2438,12 @@
   "parts": [
    {
     "food": "vanilla_extract",
-    "grams": 4
+    "grams": 5
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "1 unwaxed lemon, finely zested and juiced": {
   "parts": [
@@ -3866,7 +3867,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "Salt and pepper": {
   "parts": [
@@ -4291,11 +4293,12 @@
   "parts": [
    {
     "food": "bicarbonate_of_soda",
-    "grams": 4.6
+    "grams": 4
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "1 tsp cornflour": {
   "parts": [
@@ -4515,7 +4518,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "100g melted butter": {
   "parts": [
@@ -5176,11 +5180,12 @@
   "parts": [
    {
     "food": "greek_yoghurt",
-    "grams": 60
+    "grams": 45
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "3 tbsp double cream": {
   "parts": [
@@ -6748,7 +6753,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "2 garlic cloves, crushed": {
   "parts": [
@@ -7890,7 +7896,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "½ tsp garam masala": {
   "parts": [
@@ -8005,6 +8012,50 @@
    {
     "food": "white_miso",
     "grams": 27
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "3 very ripe bananas (about 350g peeled)": {
+  "parts": [
+   {
+    "food": "banana_raw",
+    "grams": 350
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "75g butter, melted": {
+  "parts": [
+   {
+    "food": "butter",
+    "grams": 75
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "200g plain flour": {
+  "parts": [
+   {
+    "food": "plain_flour",
+    "grams": 200
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "½ tsp ground cinnamon": {
+  "parts": [
+   {
+    "food": "cinnamon_ground",
+    "grams": 1
    }
   ],
   "per_serving": false,

@@ -2473,7 +2473,7 @@
     },
     "image": true,
     "nutrition": {
-      "kcal": 250,
+      "kcal": 255,
       "protein": 10,
       "carbs": 30,
       "sugars": 1,
@@ -10031,6 +10031,223 @@
       "satfat": 3.1,
       "fibre": 5.7,
       "salt": 3.4,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "soft-chocolate-chip-cookies",
+    "title": "Soft & chewy chocolate chip cookies",
+    "meal": "snack",
+    "gentle": false,
+    "time": 50,
+    "serves": 14,
+    "texture": "soft",
+    "summary": "Bakery-style cookies with golden edges, soft chewy middles and pools of melted chocolate. No nuts.",
+    "ingredients": [
+      "125g butter, softened",
+      "100g light brown soft sugar",
+      "50g caster sugar",
+      "1 egg",
+      "1 tsp vanilla extract",
+      "200g plain flour",
+      "1 tbsp cornflour",
+      "½ tsp bicarbonate of soda",
+      "Pinch of salt",
+      "150g milk or dark chocolate chips"
+    ],
+    "steps": [
+      "Beat the butter and both sugars together for 2–3 minutes until pale and creamy.",
+      "Beat in the egg and vanilla.",
+      "Stir in the flour, cornflour, bicarbonate of soda and salt until just combined, then fold in the chocolate chips.",
+      "Chill the dough for 20 minutes (this keeps the cookies thick and chewy). Heat the oven to 180°C (160°C fan) and line 2 baking trays.",
+      "Roll into 14 balls, spaced well apart on the trays. Bake for 9–10 minutes, until the edges are just golden but the middles still look slightly underdone.",
+      "Leave on the trays for 10 minutes to firm up, then move to a rack. They stay soft in the middle."
+    ],
+    "tip": "Taking them out while the centres still look soft is what keeps them chewy rather than crunchy. Chocolate chips are fine; just avoid versions with nuts or seeds added.",
+    "swaps": [
+      "Use white chocolate chips",
+      "Freeze the dough balls and bake from frozen for 11–12 minutes"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 0,
+      "freezerMonths": 3,
+      "batch": true,
+      "roomDays": 4,
+      "text": "Keep in an airtight tin for up to 4 days — a slice of bread in the tin keeps them soft. Freeze baked cookies, or the dough balls, for 3 months."
+    },
+    "nutrition": {
+      "kcal": 225,
+      "protein": 3,
+      "carbs": 28,
+      "sugars": 17,
+      "fat": 11,
+      "satfat": 6.7,
+      "fibre": 0.7,
+      "salt": 0.3,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "soft-double-chocolate-cookies",
+    "title": "Fudgy double chocolate cookies",
+    "meal": "snack",
+    "gentle": false,
+    "time": 45,
+    "serves": 12,
+    "texture": "soft",
+    "summary": "Rich, brownie-like chocolate cookies with a soft, fudgy middle and melting white chocolate chips.",
+    "ingredients": [
+      "115g butter, softened",
+      "150g light brown soft sugar",
+      "1 egg",
+      "1 tsp vanilla extract",
+      "150g plain flour",
+      "30g cocoa powder",
+      "½ tsp bicarbonate of soda",
+      "Pinch of salt",
+      "100g white chocolate chips"
+    ],
+    "steps": [
+      "Beat the butter and sugar together until creamy, then beat in the egg and vanilla.",
+      "Sift in the flour, cocoa, bicarbonate of soda and salt, and stir to a soft dough. Fold in the white chocolate chips.",
+      "Chill for 20 minutes. Heat the oven to 180°C (160°C fan) and line 2 baking trays.",
+      "Roll into 12 balls and space well apart. Bake for 9–10 minutes — they'll look soft and slightly cracked.",
+      "Cool on the trays for 10 minutes before moving."
+    ],
+    "tip": "Cocoa and chocolate contain a little caffeine, so go easy if that affects you. Don't overbake — they firm up as they cool.",
+    "swaps": [
+      "Use milk chocolate chips instead of white"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 0,
+      "freezerMonths": 3,
+      "batch": true,
+      "roomDays": 4,
+      "text": "Keep in an airtight tin for up to 4 days. Freeze baked cookies or dough balls for 3 months."
+    },
+    "nutrition": {
+      "kcal": 225,
+      "protein": 3,
+      "carbs": 27,
+      "sugars": 17,
+      "fat": 12,
+      "satfat": 7.1,
+      "fibre": 1.2,
+      "salt": 0.3,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "soft-ginger-cookies",
+    "title": "Soft golden syrup ginger cookies",
+    "meal": "snack",
+    "gentle": false,
+    "time": 35,
+    "serves": 14,
+    "texture": "soft",
+    "summary": "Soft, cakey cookies warmly spiced with ground ginger and golden syrup — gently spiced, not hot.",
+    "ingredients": [
+      "100g butter",
+      "75g light brown soft sugar",
+      "3 tbsp golden syrup",
+      "1 egg yolk",
+      "200g plain flour",
+      "2 tsp ground ginger",
+      "½ tsp ground cinnamon",
+      "½ tsp bicarbonate of soda",
+      "Pinch of salt",
+      "2 tbsp caster sugar, for rolling"
+    ],
+    "steps": [
+      "Heat the oven to 180°C (160°C fan) and line 2 baking trays.",
+      "Melt the butter, brown sugar and golden syrup together in a pan over a low heat. Cool for 5 minutes, then stir in the egg yolk.",
+      "Stir in the flour, ginger, cinnamon, bicarbonate of soda and salt to make a soft dough.",
+      "Roll into 14 balls, roll each in caster sugar and space apart on the trays.",
+      "Bake for 8–9 minutes until puffed and crackled but still soft. Cool on the trays for 10 minutes."
+    ],
+    "tip": "Ground ginger gives warmth without heat. Short baking keeps them soft and cakey rather than snappy like a ginger nut.",
+    "swaps": [
+      "Use 1 tsp ginger for a milder cookie"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 0,
+      "freezerMonths": 3,
+      "batch": true,
+      "roomDays": 5,
+      "text": "Keep in an airtight tin for up to 5 days. Freeze for 3 months."
+    },
+    "nutrition": {
+      "kcal": 145,
+      "protein": 2,
+      "carbs": 20,
+      "sugars": 10,
+      "fat": 6,
+      "satfat": 3.9,
+      "fibre": 0.5,
+      "salt": 0.3,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "lemon-white-chocolate-cookies",
+    "title": "Soft lemon & white chocolate cookies",
+    "meal": "snack",
+    "gentle": false,
+    "time": 45,
+    "serves": 14,
+    "texture": "soft",
+    "summary": "Bright, buttery cookies with lemon zest and creamy white chocolate — soft in the middle.",
+    "ingredients": [
+      "125g butter, softened",
+      "125g caster sugar",
+      "1 egg",
+      "1 lemon, zested",
+      "1 tbsp lemon juice",
+      "210g plain flour",
+      "½ tsp bicarbonate of soda",
+      "Pinch of salt",
+      "100g white chocolate chips"
+    ],
+    "steps": [
+      "Beat the butter, sugar and lemon zest together until pale and fluffy.",
+      "Beat in the egg and lemon juice.",
+      "Stir in the flour, bicarbonate of soda and salt, then fold in the white chocolate chips.",
+      "Chill for 20 minutes. Heat the oven to 180°C (160°C fan) and line 2 baking trays.",
+      "Roll into 14 balls and space well apart. Bake for 9–10 minutes until just pale golden at the edges.",
+      "Cool on the trays for 10 minutes so they stay soft."
+    ],
+    "tip": "Zest only the yellow part of the lemon (not the white pith) for flavour without bitterness.",
+    "swaps": [
+      "Use orange zest and juice instead of lemon"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 0,
+      "freezerMonths": 3,
+      "batch": true,
+      "roomDays": 4,
+      "text": "Keep in an airtight tin for up to 4 days. Freeze baked cookies or dough balls for 3 months."
+    },
+    "nutrition": {
+      "kcal": 200,
+      "protein": 2,
+      "carbs": 24,
+      "sugars": 13,
+      "fat": 10,
+      "satfat": 6.2,
+      "fibre": 0.5,
+      "salt": 0.3,
       "servedWith": [],
       "complete": true
     },

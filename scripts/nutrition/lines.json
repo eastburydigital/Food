@@ -65,11 +65,12 @@
   "parts": [
    {
     "food": "egg_yolk",
-    "grams": 17
+    "grams": 18
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "1 jar (about 220g drained) roasted red peppers": {
   "parts": [
@@ -1743,7 +1744,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "75ml milk": {
   "parts": [
@@ -1949,11 +1951,12 @@
   "parts": [
    {
     "food": "bicarbonate_of_soda",
-    "grams": 2.3
+    "grams": 2
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "½ tsp grated ginger": {
   "parts": [
@@ -3625,7 +3628,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "50g feta": {
   "parts": [
@@ -4177,7 +4181,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "1 tbsp fresh coriander, very finely chopped (optional)": {
   "parts": [
@@ -4207,7 +4212,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "1 tbsp mild curry powder": {
   "parts": [
@@ -6013,7 +6019,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "1 garlic clove, crushed": {
   "parts": [
@@ -6602,7 +6609,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "150g red lentils, rinsed": {
   "parts": [
@@ -7178,7 +7186,8 @@
    }
   ],
   "per_serving": false,
-  "include": true
+  "include": true,
+  "note": ""
  },
  "3 tbsp passata": {
   "parts": [
@@ -8056,6 +8065,138 @@
    {
     "food": "cinnamon_ground",
     "grams": 1
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "2 tsp ground ginger": {
+  "parts": [
+   {
+    "food": "ginger_ground",
+    "grams": 4
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "30g cocoa powder": {
+  "parts": [
+   {
+    "food": "cocoa_powder",
+    "grams": 30
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "150g light brown soft sugar": {
+  "parts": [
+   {
+    "food": "brown_sugar_soft",
+    "grams": 150
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "115g butter, softened": {
+  "parts": [
+   {
+    "food": "butter",
+    "grams": 115
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "100g butter": {
+  "parts": [
+   {
+    "food": "butter",
+    "grams": 100
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "100g white chocolate chips": {
+  "parts": [
+   {
+    "food": "white_chocolate",
+    "grams": 100
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1 lemon, zested": {
+  "parts": [
+   {
+    "food": "lemon_zest",
+    "grams": 2
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "150g milk or dark chocolate chips": {
+  "parts": [
+   {
+    "food": "milk_chocolate",
+    "grams": 150
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "125g butter, softened": {
+  "parts": [
+   {
+    "food": "butter",
+    "grams": 125
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "2 tbsp caster sugar, for rolling": {
+  "parts": [
+   {
+    "food": "sugar_white",
+    "grams": 10
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "125g caster sugar": {
+  "parts": [
+   {
+    "food": "sugar_white",
+    "grams": 125
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "210g plain flour": {
+  "parts": [
+   {
+    "food": "plain_flour",
+    "grams": 210
    }
   ],
   "per_serving": false,

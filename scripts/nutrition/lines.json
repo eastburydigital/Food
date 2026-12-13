@@ -8202,5 +8202,291 @@
   "per_serving": false,
   "include": true,
   "note": ""
+ },
+ "1 large cauliflower, outer leaves removed": {
+  "parts": [
+   {
+    "food": "cauliflower_raw",
+    "grams": 700
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": "edible weight without core"
+ },
+ "1 onion, halved": {
+  "parts": [
+   {
+    "food": "onion_raw",
+    "grams": 0
+   }
+  ],
+  "per_serving": false,
+  "include": false,
+  "note": "removed before serving"
+ },
+ "1 onion, very finely chopped": {
+  "parts": [
+   {
+    "food": "onion_raw",
+    "grams": 150
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1 orange, zested": {
+  "parts": [
+   {
+    "food": "lemon_zest",
+    "grams": 3
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1 tsp brown sugar": {
+  "parts": [
+   {
+    "food": "brown_sugar_soft",
+    "grams": 4
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1.5kg floury potatoes (e.g. Maris Piper), peeled and cut into large chunks": {
+  "parts": [
+   {
+    "food": "potato_raw",
+    "grams": 1500
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "100g fresh white breadcrumbs": {
+  "parts": [
+   {
+    "food": "breadcrumbs_fresh_white",
+    "grams": 100
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "100ml orange juice": {
+  "parts": [
+   {
+    "food": "orange_juice",
+    "grams": 100
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "125g soft vegetarian goat's cheese": {
+  "parts": [
+   {
+    "food": "goats_cheese_soft",
+    "grams": 125
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "2 tbsp double cream": {
+  "parts": [
+   {
+    "food": "double_cream",
+    "grams": 30
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "2 tbsp seedless jam (e.g. apricot), for glazing": {
+  "parts": [
+   {
+    "food": "jam_seedless",
+    "grams": 40
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "2 × 280g blocks firm tofu, pressed": {
+  "parts": [
+   {
+    "food": "tofu_firm",
+    "grams": 560
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "200g baby spinach": {
+  "parts": [
+   {
+    "food": "spinach_raw",
+    "grams": 200
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "250g fresh or frozen cranberries": {
+  "parts": [
+   {
+    "food": "cranberries_raw",
+    "grams": 150
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": "about 150 g pulp passes the sieve"
+ },
+ "3 tbsp maple syrup": {
+  "parts": [
+   {
+    "food": "maple_syrup",
+    "grams": 60
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "320g ready-rolled all-butter puff pastry": {
+  "parts": [
+   {
+    "food": "puff_pastry",
+    "grams": 320
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "4 tbsp vegetable oil": {
+  "parts": [
+   {
+    "food": "vegetable_oil",
+    "grams": 26
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": "about half the roasting oil is absorbed"
+ },
+ "400g carrots, peeled and sliced": {
+  "parts": [
+   {
+    "food": "carrot_raw",
+    "grams": 400
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "500g swede, peeled and cut into small cubes": {
+  "parts": [
+   {
+    "food": "swede_raw",
+    "grams": 500
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "6 cloves": {
+  "parts": [
+   {
+    "food": "cloves_whole",
+    "grams": 0
+   }
+  ],
+  "per_serving": false,
+  "include": false,
+  "note": "removed before serving"
+ },
+ "6 sage leaves, very finely chopped": {
+  "parts": [
+   {
+    "food": "sage_fresh",
+    "grams": 3
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "600g carrots, peeled and cut into thick slices": {
+  "parts": [
+   {
+    "food": "carrot_raw",
+    "grams": 600
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "8 sage leaves, very finely chopped": {
+  "parts": [
+   {
+    "food": "sage_fresh",
+    "grams": 4
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "800g butternut squash, peeled, deseeded and cut into 2cm cubes": {
+  "parts": [
+   {
+    "food": "butternut_squash_raw",
+    "grams": 800
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "800g parsnips, peeled, woody cores removed, cut into chunks": {
+  "parts": [
+   {
+    "food": "parsnip_raw",
+    "grams": 700
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": "after removing cores"
+ },
+ "Pinch of dried thyme": {
+  "parts": [
+   {
+    "food": "thyme_dried",
+    "grams": 0.3
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
  }
 }

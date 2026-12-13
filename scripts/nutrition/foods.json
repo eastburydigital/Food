@@ -2493,5 +2493,60 @@
   "unit_g": {
    "tbsp": 15
   }
+ },
+ "swede_raw": {
+  "name": "Swede, raw",
+  "kcal": 24,
+  "protein": 0.7,
+  "carbs": 5.0,
+  "sugars": 4.4,
+  "fat": 0.3,
+  "satfat": 0.0,
+  "fibre": 2.4,
+  "salt": 0.03
+ },
+ "cranberries_raw": {
+  "name": "Cranberries, raw",
+  "kcal": 46,
+  "protein": 0.4,
+  "carbs": 12.0,
+  "sugars": 4.3,
+  "fat": 0.1,
+  "satfat": 0.0,
+  "fibre": 3.6,
+  "salt": 0.0
+ },
+ "goats_cheese_soft": {
+  "name": "Goat's cheese, soft (vegetarian)",
+  "kcal": 265,
+  "protein": 18.0,
+  "carbs": 1.0,
+  "sugars": 1.0,
+  "fat": 21.0,
+  "satfat": 14.5,
+  "fibre": 0.0,
+  "salt": 1.5
+ },
+ "brie": {
+  "name": "Brie (vegetarian)",
+  "kcal": 334,
+  "protein": 20.8,
+  "carbs": 0.5,
+  "sugars": 0.5,
+  "fat": 27.7,
+  "satfat": 17.4,
+  "fibre": 0.0,
+  "salt": 1.6
+ },
+ "cloves_whole": {
+  "name": "Cloves, whole",
+  "kcal": 274,
+  "protein": 6.0,
+  "carbs": 65.5,
+  "sugars": 2.4,
+  "fat": 13.0,
+  "satfat": 4.0,
+  "fibre": 33.9,
+  "salt": 0.7
  }
 }

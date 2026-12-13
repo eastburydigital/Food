@@ -10252,5 +10252,681 @@
       "complete": true
     },
     "image": true
+  },
+  {
+    "id": "squash-spinach-ricotta-wellington",
+    "title": "Butternut, spinach & ricotta Wellington",
+    "meal": "dinner",
+    "gentle": false,
+    "time": 100,
+    "serves": 6,
+    "texture": "regular",
+    "summary": "A golden puff pastry centrepiece filled with sweet roasted squash, creamy ricotta and spinach — a showstopper for the Christmas table.",
+    "ingredients": [
+      "800g butternut squash, peeled, deseeded and cut into 2cm cubes",
+      "1 tbsp olive oil",
+      "1 tsp dried thyme",
+      "200g baby spinach",
+      "250g ricotta",
+      "60g vegetarian Italian-style hard cheese, grated",
+      "Pinch of ground nutmeg",
+      "320g ready-rolled all-butter puff pastry",
+      "1 egg, beaten",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Heat the oven to 200°C (180°C fan). Toss the squash with the oil and thyme and roast for 30 minutes until very soft. Mash roughly and leave to cool.",
+      "Wilt the spinach in a pan, squeeze out all the water and chop very finely.",
+      "Mix the ricotta, hard cheese, spinach and nutmeg. Season the squash and the ricotta mix.",
+      "Unroll the pastry on a lined tray. Spoon the squash down the middle in a log, then the ricotta mix on top. Fold the pastry over to enclose, seal the edges and turn seam-side down.",
+      "Brush with egg and score lightly. Chill for 15 minutes.",
+      "Bake for 35–40 minutes until deep golden. Rest for 10 minutes, then slice with a serrated knife."
+    ],
+    "tip": "The filling is soft and smooth; the pastry needs chewing, so take smaller pieces of the crisp edges. Most ready-rolled puff pastry is vegetarian, but check the label.",
+    "swaps": [
+      "Use feta or cheddar instead of the hard cheese",
+      "Use peeled sweet potato instead of squash"
+    ],
+    "nutrients": [
+      "protein"
+    ],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 1,
+      "batch": false,
+      "text": "Fridge leftovers for 2 days and reheat in the oven so the pastry crisps up. You can freeze the assembled, unbaked Wellington for 1 month and bake from frozen (add 15–20 minutes)."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 405,
+      "protein": 14,
+      "carbs": 33,
+      "sugars": 8,
+      "fat": 25,
+      "satfat": 11.8,
+      "fibre": 4.0,
+      "salt": 1.1,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "festive-lentil-carrot-loaf",
+    "title": "Festive red lentil & carrot roast",
+    "meal": "dinner",
+    "gentle": false,
+    "time": 90,
+    "serves": 6,
+    "texture": "soft",
+    "summary": "A nut-free alternative to a nut roast: a soft, savoury loaf of red lentils, carrot and cheese with sage and thyme, glazed and sliced at the table.",
+    "ingredients": [
+      "200g red lentils, rinsed",
+      "500ml vegetable stock",
+      "1 tbsp olive oil",
+      "1 onion, very finely chopped",
+      "2 carrots, peeled and finely grated",
+      "1 garlic clove, crushed",
+      "1 tsp dried thyme",
+      "6 sage leaves, very finely chopped",
+      "100g fresh white breadcrumbs",
+      "100g cheddar, grated",
+      "2 eggs, beaten",
+      "1 tbsp vegetarian Worcestershire sauce",
+      "2 tbsp seedless jam (e.g. apricot), for glazing"
+    ],
+    "steps": [
+      "Simmer the lentils in the stock for 15–20 minutes until soft and all the liquid is absorbed. Cool slightly.",
+      "Heat the oven to 180°C (160°C fan). Grease and line a 900g (2lb) loaf tin.",
+      "Soften the onion and carrot in the oil for 10 minutes until very soft. Add the garlic, thyme and sage for 1 minute.",
+      "Mix the lentils, vegetables, breadcrumbs, cheese, eggs and Worcestershire sauce. Season, then press into the tin.",
+      "Cover with foil and bake for 40 minutes. Uncover, brush with warmed jam and bake for 10 more minutes.",
+      "Rest for 10 minutes in the tin before turning out and slicing."
+    ],
+    "tip": "Red lentils break down completely, so this is soft all the way through — no nuts or chestnuts needed. Lovely with the smooth onion gravy.",
+    "swaps": [
+      "Use cranberry sauce (sieved) to glaze instead of jam"
+    ],
+    "nutrients": [
+      "protein",
+      "iron"
+    ],
+    "storage": {
+      "fridgeDays": 3,
+      "freezerMonths": 3,
+      "batch": true,
+      "text": "Make it a day ahead and reheat, covered, at 180°C for 20–25 minutes. Fridge for 3 days or freeze in slices for 3 months."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 305,
+      "protein": 17,
+      "carbs": 33,
+      "sugars": 9,
+      "fat": 11,
+      "satfat": 4.7,
+      "fibre": 5.5,
+      "salt": 1.4,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "whole-roast-cauliflower-cheese",
+    "title": "Whole roast cauliflower cheese",
+    "meal": "dinner",
+    "gentle": false,
+    "time": 60,
+    "serves": 4,
+    "texture": "soft",
+    "summary": "A whole cauliflower, cooked until tender, smothered in a mustardy cheddar sauce and baked until golden — a festive centrepiece.",
+    "ingredients": [
+      "1 large cauliflower, outer leaves removed",
+      "40g butter",
+      "40g plain flour",
+      "500ml milk",
+      "150g mature cheddar, grated",
+      "1 tsp Dijon mustard",
+      "Pinch of ground nutmeg",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Heat the oven to 200°C (180°C fan). Trim the stalk so the cauliflower sits flat.",
+      "Simmer the whole cauliflower in a large pan of salted water for 15–20 minutes, until a knife slides easily into the centre. Drain well and put in a baking dish.",
+      "Melt the butter, stir in the flour for 1 minute, then whisk in the milk until thick and smooth. Stir in most of the cheese, the mustard and nutmeg, and season.",
+      "Pour the sauce over the cauliflower, scatter with the rest of the cheese and bake for 20–25 minutes until bubbling and golden.",
+      "Cut into wedges at the table. Leave the tough central core on the plate."
+    ],
+    "tip": "Cook the cauliflower until it's completely tender and leave the stalk and core. Cauliflower can cause wind, so keep portions moderate.",
+    "swaps": [
+      "Use gruyère or a vegetarian Comté-style cheese for a richer sauce"
+    ],
+    "nutrients": [
+      "protein",
+      "calcium",
+      "b12"
+    ],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 0,
+      "batch": false,
+      "text": "Fridge leftovers for 2 days and reheat until piping hot. Don't freeze — the sauce splits."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 385,
+      "protein": 21,
+      "carbs": 19,
+      "sugars": 11,
+      "fat": 25,
+      "satfat": 15.2,
+      "fibre": 3.6,
+      "salt": 1.3,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "maple-orange-glazed-tofu-roast",
+    "title": "Maple & orange glazed tofu roast",
+    "meal": "dinner",
+    "gentle": false,
+    "time": 75,
+    "serves": 4,
+    "texture": "soft",
+    "summary": "Thick slabs of tofu marinated in maple, orange and soy, then roasted until sticky and glazed — like a festive ham, without the meat.",
+    "ingredients": [
+      "2 × 280g blocks firm tofu, pressed",
+      "3 tbsp maple syrup",
+      "100ml orange juice",
+      "2 tbsp soy sauce",
+      "1 tsp Dijon mustard",
+      "½ tsp ground cinnamon",
+      "1 garlic clove, crushed",
+      "1 tbsp olive oil"
+    ],
+    "steps": [
+      "Press the tofu for at least 20 minutes, then cut each block in half through the middle to make 4 thick slabs. Score the tops in a criss-cross.",
+      "Mix the maple syrup, orange juice, soy sauce, mustard, cinnamon and garlic. Marinate the tofu for 30 minutes, turning once.",
+      "Heat the oven to 200°C (180°C fan). Put the tofu in an oiled dish and roast for 15 minutes.",
+      "Meanwhile, simmer the leftover marinade in a small pan for 3–4 minutes until syrupy.",
+      "Brush the glaze over the tofu and roast for 10–15 minutes more, basting once, until sticky and golden."
+    ],
+    "tip": "Tofu is soft and high in protein. Strain the orange juice if it has bits.",
+    "swaps": [
+      "Use honey instead of maple syrup"
+    ],
+    "nutrients": [
+      "protein",
+      "iron"
+    ],
+    "storage": {
+      "fridgeDays": 3,
+      "freezerMonths": 0,
+      "batch": false,
+      "text": "Fridge for 3 days. Eat cold in sandwiches or reheat gently. Don't freeze — tofu goes spongy."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 270,
+      "protein": 20,
+      "carbs": 14,
+      "sugars": 12,
+      "fat": 14,
+      "satfat": 2.2,
+      "fibre": 2.5,
+      "salt": 1.3,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "squash-goats-cheese-christmas-tart",
+    "title": "Squash, soft onion & goat's cheese tart",
+    "meal": "dinner",
+    "gentle": false,
+    "time": 70,
+    "serves": 6,
+    "texture": "regular",
+    "summary": "A puff pastry tart spread with sweet roasted squash purée, slow-cooked onions and creamy goat's cheese, glazed with a little honey.",
+    "ingredients": [
+      "600g butternut squash, peeled, deseeded and cubed",
+      "2 tbsp olive oil",
+      "2 onions, thinly sliced",
+      "1 tsp dried thyme",
+      "320g ready-rolled all-butter puff pastry",
+      "125g soft vegetarian goat's cheese",
+      "1 tbsp honey",
+      "1 egg, beaten"
+    ],
+    "steps": [
+      "Heat the oven to 200°C (180°C fan). Roast the squash in 1 tbsp oil for 30 minutes until very soft, then mash until smooth and season.",
+      "Meanwhile, cook the onions in the rest of the oil over a low heat for 25 minutes, stirring often, until very soft and golden. Stir in the thyme.",
+      "Unroll the pastry on a lined tray and score a 2cm border. Prick the middle with a fork and brush the border with egg.",
+      "Spread the squash inside the border, top with the onions and crumble over the goat's cheese.",
+      "Bake for 20–25 minutes until the pastry is risen and golden. Drizzle with honey and serve in slices."
+    ],
+    "tip": "Cook the onions low and slow until they're silky — that's what keeps the topping soft. Chew the pastry edges well.",
+    "swaps": [
+      "Use brie or feta instead of goat's cheese",
+      "Use peeled sweet potato instead of squash"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 0,
+      "batch": false,
+      "text": "Fridge for 2 days and reheat in the oven to crisp the pastry. The squash purée and onions can be made a day ahead."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 390,
+      "protein": 10,
+      "carbs": 36,
+      "sugars": 11,
+      "fat": 23,
+      "satfat": 10.3,
+      "fibre": 3.6,
+      "salt": 0.8,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "soft-centred-roast-potatoes",
+    "title": "Golden roast potatoes",
+    "meal": "side",
+    "gentle": false,
+    "time": 75,
+    "serves": 6,
+    "texture": "regular",
+    "summary": "Fluffy-centred roast potatoes with golden edges — parboiled and roasted in oil for the Christmas table.",
+    "ingredients": [
+      "1.5kg floury potatoes (e.g. Maris Piper), peeled and cut into large chunks",
+      "4 tbsp vegetable oil",
+      "1 tsp dried thyme",
+      "Salt"
+    ],
+    "steps": [
+      "Heat the oven to 200°C (180°C fan) and put the oil in a large roasting tin to heat up.",
+      "Boil the potatoes in salted water for 10 minutes until just soft at the edges. Drain and leave to steam-dry for 5 minutes, then shake gently in the pan to fluff the edges.",
+      "Carefully tip into the hot oil, turn to coat and sprinkle with thyme and salt.",
+      "Roast for 45–50 minutes, turning once, until golden. For softer roasties, cover with foil for the first 20 minutes."
+    ],
+    "tip": "Large chunks mean more fluffy centre and less crunchy edge. If very crisp bits bother you, cover with foil for part of the roasting and chew the edges well.",
+    "swaps": [
+      "Use olive oil instead of vegetable oil"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 1,
+      "batch": true,
+      "text": "Parboil and fluff a day ahead and keep in the fridge, or freeze after fluffing for 1 month and roast from frozen (add 10 minutes). Cooked leftovers keep 2 days."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 225,
+      "protein": 5,
+      "carbs": 43,
+      "sugars": 2,
+      "fat": 5,
+      "satfat": 0.3,
+      "fibre": 4.1,
+      "salt": 0.2,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "honey-glazed-carrots",
+    "title": "Honey & thyme glazed carrots",
+    "meal": "side",
+    "gentle": true,
+    "time": 25,
+    "serves": 6,
+    "texture": "soft",
+    "summary": "Peeled carrots simmered until tender, then glazed in butter, honey and a little thyme.",
+    "ingredients": [
+      "600g carrots, peeled and cut into thick slices",
+      "25g butter",
+      "1 tbsp honey",
+      "Pinch of dried thyme",
+      "Salt"
+    ],
+    "steps": [
+      "Put the carrots in a pan with just enough water to cover, plus a pinch of salt. Simmer for 12–15 minutes until very tender.",
+      "Drain off most of the water, leaving about 2 tbsp.",
+      "Add the butter, honey and thyme and bubble for 2–3 minutes, stirring, until glossy."
+    ],
+    "tip": "Cook the carrots until a fork goes through easily — softer than you might usually serve them.",
+    "swaps": [
+      "Use maple syrup instead of honey"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 3,
+      "freezerMonths": 0,
+      "batch": false,
+      "text": "Fridge for 3 days and reheat gently with a splash of water."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 75,
+      "protein": 1,
+      "carbs": 11,
+      "sugars": 10,
+      "fat": 4,
+      "satfat": 2.3,
+      "fibre": 2.6,
+      "salt": 0.3,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "creamy-carrot-swede-mash",
+    "title": "Buttery carrot & swede mash",
+    "meal": "side",
+    "gentle": true,
+    "time": 35,
+    "serves": 6,
+    "texture": "smooth",
+    "summary": "A classic British Christmas side: sweet carrot and swede mashed with butter and black pepper.",
+    "ingredients": [
+      "500g swede, peeled and cut into small cubes",
+      "400g carrots, peeled and sliced",
+      "40g butter",
+      "Pinch of ground nutmeg",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Boil the swede and carrots in salted water for 20–25 minutes until completely soft.",
+      "Drain well and leave to steam-dry for 2 minutes.",
+      "Mash with the butter and nutmeg until very smooth (or blend for an extra-smooth purée). Season to taste."
+    ],
+    "tip": "Swede must be cooked until it's very soft; blending makes it completely smooth.",
+    "swaps": [
+      "Use parsnip (woody core removed) instead of swede"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 3,
+      "freezerMonths": 3,
+      "batch": true,
+      "text": "Make ahead: fridge for 3 days or freeze for 3 months. Reheat with a little butter until piping hot."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 95,
+      "protein": 1,
+      "carbs": 10,
+      "sugars": 9,
+      "fat": 6,
+      "satfat": 3.6,
+      "fibre": 3.8,
+      "salt": 0.4,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "smooth-parsnip-puree",
+    "title": "Silky roast parsnip purée",
+    "meal": "side",
+    "gentle": true,
+    "time": 45,
+    "serves": 6,
+    "texture": "smooth",
+    "summary": "Sweet roast parsnips blended with butter and milk into a silky purée — all the flavour of roast parsnips without the fibrous bits.",
+    "ingredients": [
+      "800g parsnips, peeled, woody cores removed, cut into chunks",
+      "1 tbsp olive oil",
+      "1 tbsp honey",
+      "25g butter",
+      "100ml milk",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Heat the oven to 200°C (180°C fan). Toss the parsnips with the oil and honey and roast for 30–35 minutes until very soft and golden.",
+      "Blend with the butter and milk until silky smooth. Push through a sieve if any fibres remain.",
+      "Season and reheat gently to serve."
+    ],
+    "tip": "Cutting out the woody core and blending (then sieving if needed) removes the stringy fibres parsnips can have.",
+    "swaps": [
+      "Use oat milk and olive oil to make it dairy-free"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 3,
+      "freezerMonths": 3,
+      "batch": true,
+      "text": "Fridge for 3 days or freeze for 3 months. Reheat with a splash of milk."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 145,
+      "protein": 3,
+      "carbs": 18,
+      "sugars": 10,
+      "fat": 7,
+      "satfat": 2.9,
+      "fibre": 5.4,
+      "salt": 0.2,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "smooth-vegetarian-onion-gravy",
+    "title": "Smooth vegetarian onion gravy",
+    "meal": "side",
+    "gentle": false,
+    "time": 40,
+    "serves": 6,
+    "texture": "smooth",
+    "summary": "A rich, glossy gravy made from slow-cooked onions, then blended smooth — perfect with the roast.",
+    "ingredients": [
+      "1 tbsp olive oil",
+      "15g butter",
+      "2 onions, thinly sliced",
+      "1 tsp brown sugar",
+      "1 tbsp plain flour",
+      "500ml vegetable stock",
+      "1 tbsp soy sauce",
+      "1 tsp vegetarian Worcestershire sauce",
+      "½ tsp dried thyme"
+    ],
+    "steps": [
+      "Cook the onions in the oil and butter over a low heat for 20 minutes, stirring often, until soft and deep golden. Add the sugar for the last 5 minutes.",
+      "Stir in the flour for 1 minute, then gradually add the stock, soy sauce, Worcestershire sauce and thyme.",
+      "Simmer for 10 minutes until thickened.",
+      "Blend until completely smooth. Add a splash of water if it's too thick."
+    ],
+    "tip": "Blending makes it smooth, so you get the flavour without onion strands. Use reduced-salt stock to keep the salt down.",
+    "swaps": [
+      "Use cornflour instead of plain flour for gluten-free"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 3,
+      "freezerMonths": 3,
+      "batch": true,
+      "text": "Make ahead: fridge for 3 days or freeze for 3 months. Reheat until bubbling."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 70,
+      "protein": 1,
+      "carbs": 7,
+      "sugars": 4,
+      "fat": 5,
+      "satfat": 1.7,
+      "fibre": 1.0,
+      "salt": 1.2,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "smooth-cranberry-orange-sauce",
+    "title": "Smooth cranberry & orange sauce",
+    "meal": "side",
+    "gentle": false,
+    "time": 20,
+    "serves": 8,
+    "texture": "smooth",
+    "summary": "Tangy homemade cranberry sauce with orange, pushed through a sieve so it's silky and free of skins.",
+    "ingredients": [
+      "250g fresh or frozen cranberries",
+      "100g caster sugar",
+      "100ml orange juice",
+      "1 orange, zested"
+    ],
+    "steps": [
+      "Put the cranberries, sugar and orange juice in a pan. Simmer for 8–10 minutes until the berries burst and soften.",
+      "Push through a fine sieve with the back of a spoon to remove all the skins and seeds. Discard what's left in the sieve.",
+      "Stir in the orange zest. It thickens as it cools."
+    ],
+    "tip": "Sieving is the key step: it removes the cranberry skins and tiny seeds, leaving a smooth sauce. Shop-bought cranberry sauce usually contains whole berries.",
+    "swaps": [
+      "Use seedless redcurrant jelly instead, warmed with a little orange juice"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 4,
+      "freezerMonths": 3,
+      "batch": true,
+      "text": "Fridge in a clean jar for up to 4 days, or freeze for 3 months."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 65,
+      "protein": 0,
+      "carbs": 16,
+      "sugars": 14,
+      "fat": 0,
+      "satfat": 0.0,
+      "fibre": 0.8,
+      "salt": 0.0,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "classic-bread-sauce",
+    "title": "Classic bread sauce",
+    "meal": "side",
+    "gentle": true,
+    "time": 40,
+    "serves": 6,
+    "texture": "smooth",
+    "summary": "A creamy, gently spiced British Christmas favourite made from milk infused with onion, cloves and bay.",
+    "ingredients": [
+      "600ml milk",
+      "1 onion, halved",
+      "6 cloves",
+      "1 bay leaf",
+      "100g fresh white breadcrumbs",
+      "25g butter",
+      "2 tbsp double cream",
+      "Pinch of ground nutmeg",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Stud the onion halves with the cloves. Put in a pan with the milk and bay leaf and bring just to the boil.",
+      "Take off the heat and leave to infuse for 20 minutes. Lift out the onion, cloves and bay leaf.",
+      "Stir in the breadcrumbs and simmer gently for 5 minutes, stirring, until thick.",
+      "Stir in the butter, cream and nutmeg, season, and blend briefly if you like it completely smooth."
+    ],
+    "tip": "The onion, cloves and bay leaf are removed before serving, so the sauce is soft and smooth. Use crustless white bread for the crumbs.",
+    "swaps": [
+      "Use extra milk instead of cream for a lighter sauce"
+    ],
+    "nutrients": [
+      "calcium"
+    ],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 1,
+      "batch": false,
+      "text": "Fridge for 2 days and reheat with a splash of milk. Freezes for 1 month."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 140,
+      "protein": 5,
+      "carbs": 13,
+      "sugars": 6,
+      "fat": 8,
+      "satfat": 5.0,
+      "fibre": 0.5,
+      "salt": 0.5,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "sage-onion-stuffing-balls",
+    "title": "Soft sage & onion stuffing balls",
+    "meal": "side",
+    "gentle": false,
+    "time": 45,
+    "serves": 6,
+    "texture": "soft",
+    "summary": "Classic vegetarian sage and onion stuffing made with white breadcrumbs and butter, baked into soft little balls.",
+    "ingredients": [
+      "50g butter",
+      "1 onion, very finely chopped",
+      "8 sage leaves, very finely chopped",
+      "1 tsp dried thyme",
+      "200g fresh white breadcrumbs",
+      "1 egg, beaten",
+      "100ml vegetable stock",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Heat the oven to 190°C (170°C fan) and grease a baking tray.",
+      "Melt the butter and cook the onion over a low heat for 10–12 minutes until very soft. Add the sage and thyme for 1 minute.",
+      "Mix with the breadcrumbs, egg and stock to a soft, sticky mixture. Season.",
+      "Roll into 12 balls and put on the tray.",
+      "Bake for 20–25 minutes until golden outside and soft inside."
+    ],
+    "tip": "Shop-bought stuffing mixes are often coarse and include dried onion pieces and herbs; this homemade version is soft and smooth inside.",
+    "swaps": [
+      "Add 1 peeled, finely grated apple for a sweeter stuffing"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 3,
+      "batch": true,
+      "text": "Freeze the uncooked balls for 3 months and bake from frozen (add 5–10 minutes). Cooked balls keep 2 days in the fridge."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 165,
+      "protein": 4,
+      "carbs": 17,
+      "sugars": 3,
+      "fat": 8,
+      "satfat": 4.8,
+      "fibre": 1.5,
+      "salt": 0.8,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
   }
 ]

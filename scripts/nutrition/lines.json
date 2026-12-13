@@ -8609,5 +8609,449 @@
   "per_serving": false,
   "include": true,
   "note": ""
+ },
+ "1 courgette, peeled and diced": {
+  "parts": [
+   {
+    "food": "courgette_raw",
+    "grams": 180
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1 garlic clove, halved": {
+  "parts": [
+   {
+    "food": "garlic_raw",
+    "grams": 0
+   }
+  ],
+  "per_serving": false,
+  "include": false,
+  "note": "rubbed on the pot and discarded"
+ },
+ "1 lemon, cut into wedges": {
+  "parts": [
+   {
+    "food": "lemon_juice",
+    "grams": 15
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1 small pumpkin (about 1.5kg)": {
+  "parts": [
+   {
+    "food": "pumpkin_raw",
+    "grams": 500
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": "about 500 g soft flesh eaten with the risotto"
+ },
+ "1 small white baguette, cut into cubes": {
+  "parts": [
+   {
+    "food": "white_bread",
+    "grams": 150
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1 sweet potato, peeled and diced small": {
+  "parts": [
+   {
+    "food": "sweet_potato_raw",
+    "grams": 220
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1 tbsp very finely chopped dill (optional)": {
+  "parts": [
+   {
+    "food": "dill_fresh",
+    "grams": 3
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1 tsp ground cinnamon, plus extra for dusting": {
+  "parts": [
+   {
+    "food": "cinnamon_ground",
+    "grams": 3
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1.2 litres hot vegetable stock": {
+  "parts": [
+   {
+    "food": "vegetable_stock",
+    "grams": 1200
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "1.2kg floury potatoes, peeled and very thinly sliced": {
+  "parts": [
+   {
+    "food": "potato_raw",
+    "grams": 1200
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "120g gruyère or mature cheddar, grated": {
+  "parts": [
+   {
+    "food": "gruyere",
+    "grams": 120
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "140g plain flour": {
+  "parts": [
+   {
+    "food": "plain_flour",
+    "grams": 140
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "150g gruyère or cheddar, grated": {
+  "parts": [
+   {
+    "food": "gruyere",
+    "grams": 150
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "2 carrots, peeled and diced small": {
+  "parts": [
+   {
+    "food": "carrot_raw",
+    "grams": 160
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "2 jarred roasted red peppers, skins removed, sliced": {
+  "parts": [
+   {
+    "food": "roasted_red_peppers_jarred",
+    "grams": 110
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "2 leeks, white parts only, very finely sliced": {
+  "parts": [
+   {
+    "food": "leek_raw",
+    "grams": 180
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "2 tsp ground cumin": {
+  "parts": [
+   {
+    "food": "cumin_ground",
+    "grams": 4
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "2 × 125g mozzarella balls, torn": {
+  "parts": [
+   {
+    "food": "mozzarella",
+    "grams": 250
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "200g cream cheese": {
+  "parts": [
+   {
+    "food": "cream_cheese_full_fat",
+    "grams": 200
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "200g gruyère, grated": {
+  "parts": [
+   {
+    "food": "gruyere",
+    "grams": 200
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "200g mild cheddar, grated": {
+  "parts": [
+   {
+    "food": "cheddar",
+    "grams": 200
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "200g passata": {
+  "parts": [
+   {
+    "food": "passata",
+    "grams": 200
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "200g risotto rice": {
+  "parts": [
+   {
+    "food": "risotto_rice_dry",
+    "grams": 200
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "200ml double cream": {
+  "parts": [
+   {
+    "food": "double_cream",
+    "grams": 200
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "250g dried cannelloni tubes": {
+  "parts": [
+   {
+    "food": "pasta_dry",
+    "grams": 250
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "250ml apple juice": {
+  "parts": [
+   {
+    "food": "apple_juice",
+    "grams": 250
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "3 leeks, white parts only, very finely sliced": {
+  "parts": [
+   {
+    "food": "leek_raw",
+    "grams": 270
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "300g white basmati rice, rinsed": {
+  "parts": [
+   {
+    "food": "basmati_rice_dry",
+    "grams": 300
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "350g paella or risotto rice": {
+  "parts": [
+   {
+    "food": "risotto_rice_dry",
+    "grams": 350
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "4 carrots, peeled, cut into chunks and boiled until very soft": {
+  "parts": [
+   {
+    "food": "carrot_raw",
+    "grams": 320
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "4 eggs, separated": {
+  "parts": [
+   {
+    "food": "egg_whole",
+    "grams": 232
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "40g butter, plus extra for greasing": {
+  "parts": [
+   {
+    "food": "butter",
+    "grams": 43
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "500g ricotta": {
+  "parts": [
+   {
+    "food": "ricotta",
+    "grams": 500
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "600g baby potatoes, peeled and boiled until tender": {
+  "parts": [
+   {
+    "food": "potato_raw",
+    "grams": 600
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "60g butter, melted": {
+  "parts": [
+   {
+    "food": "butter",
+    "grams": 60
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "8 sheets filo pastry": {
+  "parts": [
+   {
+    "food": "filo_pastry",
+    "grams": 304
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "800g butternut squash, peeled, deseeded and cubed": {
+  "parts": [
+   {
+    "food": "butternut_squash_raw",
+    "grams": 800
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "800ml hot vegetable stock": {
+  "parts": [
+   {
+    "food": "vegetable_stock",
+    "grams": 800
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "Pinch of saffron": {
+  "parts": [
+   {
+    "food": "saffron",
+    "grams": 0.05
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "Pinch of saffron, soaked in 3 tbsp warm milk": {
+  "parts": [
+   {
+    "food": "saffron",
+    "grams": 0.05
+   },
+   {
+    "food": "milk_semi_skimmed",
+    "grams": 45
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
  }
 }

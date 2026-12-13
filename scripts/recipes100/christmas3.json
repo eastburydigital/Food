@@ -1,0 +1,305 @@
+[
+  {
+    "id": "spinach-ricotta-cannelloni-wreath",
+    "title": "Spinach & ricotta cannelloni wreath",
+    "meal": "dinner", "gentle": false, "time": 75, "serves": 6, "texture": "soft",
+    "summary": "Soft cannelloni filled with creamy spinach and ricotta, arranged in a ring in a round dish, baked in tomato sauce under bubbling mozzarella.",
+    "ingredients": [
+      "400g spinach",
+      "500g ricotta",
+      "60g vegetarian Italian-style hard cheese, grated",
+      "1 egg",
+      "Pinch of ground nutmeg",
+      "1 tbsp olive oil",
+      "2 garlic cloves, crushed",
+      "700g passata",
+      "1 tsp dried oregano",
+      "250g dried cannelloni tubes",
+      "2 × 125g mozzarella balls, torn",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Heat the oven to 190°C (170°C fan). Wilt the spinach, squeeze out all the water and chop very finely.",
+      "Mix the spinach with the ricotta, half the hard cheese, the egg and nutmeg. Season, then spoon into a piping bag (or a freezer bag with the corner snipped off).",
+      "Warm the oil and garlic, add the passata and oregano and simmer for 10 minutes. Season.",
+      "Spread a third of the sauce over a large round ovenproof dish. Pipe the filling into the cannelloni and arrange them in a ring around the dish, like a wreath.",
+      "Pour over the rest of the sauce so every tube is covered, then top with mozzarella and the rest of the hard cheese.",
+      "Cover with foil and bake for 25 minutes, then uncover and bake for 15–20 minutes until the pasta is very soft and the top is golden."
+    ],
+    "tip": "Make sure the tubes are completely covered in sauce so the pasta softens all the way through. Finely chopped spinach avoids stringy leaves.",
+    "swaps": ["Use cottage cheese, blended, instead of ricotta", "Use fresh lasagne sheets rolled around the filling"],
+    "nutrients": ["protein", "calcium", "b12"],
+    "storage": {"fridgeDays": 2, "freezerMonths": 3, "batch": true, "text": "Assemble a day ahead and keep chilled, or freeze (unbaked or baked) for 3 months. Defrost overnight in the fridge and bake until piping hot."}
+  },
+  {
+    "id": "baked-pumpkin-leek-risotto",
+    "title": "Whole baked pumpkin with cheesy leek risotto",
+    "meal": "dinner", "gentle": false, "time": 105, "serves": 4, "texture": "soft",
+    "summary": "A whole small pumpkin baked until the flesh is meltingly soft, filled with creamy leek and cheese risotto. Scoop out the soft pumpkin with each serving.",
+    "ingredients": [
+      "1 small pumpkin (about 1.5kg)",
+      "1 tbsp olive oil",
+      "30g butter",
+      "2 leeks, white parts only, very finely chopped",
+      "200g risotto rice",
+      "800ml hot vegetable stock",
+      "80g gruyère or cheddar, grated",
+      "2 tbsp crème fraîche",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Heat the oven to 190°C (170°C fan). Cut a lid off the pumpkin and scoop out every seed and stringy fibre.",
+      "Rub the inside with oil, season, replace the lid and bake on a tray for 50–60 minutes until the flesh is very soft.",
+      "Meanwhile, melt the butter and cook the leeks for 10 minutes until silky. Stir in the rice for 1 minute, then add the stock a ladle at a time, stirring, for about 20 minutes until creamy.",
+      "Stir the cheese and crème fraîche into the risotto and season.",
+      "Spoon the risotto into the pumpkin, replace the lid and bake for 10 more minutes.",
+      "Bring to the table whole. Serve scoops of risotto with soft pumpkin flesh scraped from the sides. Don't eat the skin."
+    ],
+    "tip": "Remove every seed and stringy fibre before baking, and leave the skin on the plate. Cook the risotto until the rice is very soft.",
+    "swaps": ["Use a large peeled, halved butternut squash instead of pumpkin"],
+    "nutrients": ["calcium"],
+    "storage": {"fridgeDays": 1, "freezerMonths": 0, "batch": false, "text": "Contains rice: cool within 1 hour, fridge, and eat within 1 day. Reheat once until steaming hot. Don't freeze."}
+  },
+  {
+    "id": "cheesy-leek-pommes-anna",
+    "title": "Cheesy potato & leek pommes Anna",
+    "meal": "dinner", "gentle": false, "time": 95, "serves": 6, "texture": "soft",
+    "summary": "A golden cake of thinly sliced potatoes layered with buttery leeks and cheese, baked and turned out whole, then cut into wedges.",
+    "ingredients": [
+      "1.2kg floury potatoes, peeled and very thinly sliced",
+      "75g butter, melted",
+      "2 leeks, white parts only, very finely sliced",
+      "150g gruyère or cheddar, grated",
+      "1 tsp dried thyme",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Heat the oven to 200°C (180°C fan). Cook the leeks in 15g of the butter over a low heat for 10 minutes until silky.",
+      "Brush a 23cm ovenproof frying pan or round cake tin with butter. Arrange a layer of overlapping potato slices in circles.",
+      "Brush with butter, season, then scatter over some leeks, cheese and thyme. Repeat the layers, finishing with potato.",
+      "Press down firmly, cover with foil and bake for 40 minutes. Uncover, press down again and bake for 25–30 minutes until a knife slides through easily.",
+      "Rest for 5 minutes, loosen the edges, then turn out onto a board and cut into wedges."
+    ],
+    "tip": "Slice the potatoes very thinly (a mandoline helps) so the layers turn soft and tender. The golden edges are the only crisp part.",
+    "swaps": ["Use thin slices of peeled sweet potato for half the potatoes"],
+    "nutrients": ["calcium"],
+    "storage": {"fridgeDays": 2, "freezerMonths": 0, "batch": false, "text": "Fridge for 2 days and reheat in the oven until hot through."}
+  },
+  {
+    "id": "festive-paneer-biryani-pastry-lid",
+    "title": "Festive paneer biryani with a pastry lid",
+    "meal": "dinner", "gentle": false, "time": 100, "serves": 6, "texture": "soft",
+    "summary": "Layers of fragrant saffron rice, mild spiced paneer and soft vegetables, sealed under a golden pastry lid and broken open at the table.",
+    "ingredients": [
+      "300g white basmati rice, rinsed",
+      "Pinch of saffron, soaked in 3 tbsp warm milk",
+      "2 tbsp vegetable oil",
+      "2 onions, thinly sliced",
+      "2 carrots, peeled and diced small",
+      "1 sweet potato, peeled and diced small",
+      "2 garlic cloves, crushed",
+      "1 tsp grated ginger",
+      "2 tsp mild curry powder",
+      "1 tsp garam masala",
+      "225g paneer, cubed",
+      "150g Greek yoghurt",
+      "200ml vegetable stock",
+      "320g ready-rolled all-butter puff pastry",
+      "1 egg, beaten"
+    ],
+    "steps": [
+      "Boil the rice for 5 minutes, drain and spread out to cool slightly.",
+      "Cook the onions in the oil over a low heat for 15 minutes until very soft and golden. Remove half for layering.",
+      "Add the carrots, sweet potato, garlic, ginger and spices to the pan for 2 minutes, then the stock. Cover and simmer for 12–15 minutes until the vegetables are very soft. Stir in the paneer and yoghurt off the heat.",
+      "Heat the oven to 190°C (170°C fan). In a deep ovenproof dish, layer half the rice, all the vegetable curry, the reserved onions, then the rest of the rice. Drizzle over the saffron milk.",
+      "Cover tightly with the pastry, pressing it onto the rim. Brush with egg and bake for 35–40 minutes until the pastry is golden and the rice is tender.",
+      "Break the pastry at the table and serve with spoonfuls of the rice and curry."
+    ],
+    "tip": "No chilli — warmth comes from mild curry powder and garam masala. Vegetables are diced small and cooked soft before baking.",
+    "swaps": ["Use firm tofu instead of paneer", "Seal with a flour-and-water dough lid instead of puff pastry"],
+    "nutrients": ["protein", "calcium"],
+    "storage": {"fridgeDays": 1, "freezerMonths": 0, "batch": false, "text": "Contains rice: cool within 1 hour, fridge, and eat within 1 day. Reheat once until steaming hot. Don't freeze."}
+  },
+  {
+    "id": "twice-baked-cheese-souffles",
+    "title": "Twice-baked cheese soufflés",
+    "meal": "dinner", "gentle": false, "time": 75, "serves": 6, "texture": "soft",
+    "summary": "Light, puffed cheese soufflés baked once, turned out and baked again in cream until golden — impressive, but they can be made ahead.",
+    "ingredients": [
+      "40g butter, plus extra for greasing",
+      "40g plain flour",
+      "300ml milk",
+      "120g gruyère or mature cheddar, grated",
+      "1 tsp Dijon mustard",
+      "Pinch of ground nutmeg",
+      "4 eggs, separated",
+      "200ml double cream",
+      "30g vegetarian Italian-style hard cheese, grated"
+    ],
+    "steps": [
+      "Heat the oven to 180°C (160°C fan). Butter 6 ramekins well.",
+      "Melt the butter, stir in the flour, then whisk in the milk until thick. Off the heat, stir in the gruyère, mustard, nutmeg and egg yolks. Season.",
+      "Whisk the egg whites to stiff peaks. Fold a spoonful into the cheese sauce to loosen it, then gently fold in the rest.",
+      "Divide between the ramekins, put in a roasting tin and pour in hot water halfway up. Bake for 18–20 minutes until risen and set.",
+      "Cool (they'll sink — that's fine). Turn out into a buttered ovenproof dish. You can chill them for up to a day at this point.",
+      "To serve, pour the cream over, sprinkle with the hard cheese and bake at 200°C (180°C fan) for 12–15 minutes until puffed and golden."
+    ],
+    "tip": "Soft, rich and high in protein. Make them up to a day ahead and do the second bake just before eating.",
+    "swaps": ["Use milk instead of cream for the second bake, for a lighter version"],
+    "nutrients": ["protein", "calcium", "b12"],
+    "storage": {"fridgeDays": 1, "freezerMonths": 1, "batch": false, "text": "After the first bake, chill for up to 1 day or freeze for 1 month, then do the second bake from cold (add 5 minutes). Eat straight away after the second bake."}
+  },
+  {
+    "id": "vegetarian-coulibiac",
+    "title": "Vegetarian coulibiac",
+    "meal": "dinner", "gentle": false, "time": 100, "serves": 6, "texture": "regular",
+    "summary": "A Russian-style golden pastry parcel layered with lemony rice, soft spinach, boiled eggs and creamy cheese — sliced at the table to show the layers.",
+    "ingredients": [
+      "150g white basmati rice",
+      "30g butter",
+      "1 lemon, zested and juiced",
+      "1 tbsp very finely chopped dill (optional)",
+      "300g spinach",
+      "4 eggs",
+      "200g cream cheese",
+      "100g cheddar, grated",
+      "2 × 320g packs ready-rolled all-butter puff pastry",
+      "1 egg, beaten"
+    ],
+    "steps": [
+      "Cook the rice until soft, drain, then stir in the butter, lemon zest and juice and dill. Season and cool.",
+      "Wilt the spinach, squeeze dry and chop very finely. Boil the 4 eggs for 9 minutes, cool, peel and slice.",
+      "Heat the oven to 200°C (180°C fan). Lay one sheet of pastry on a lined tray.",
+      "Spread half the rice down the middle, leaving a 3cm border. Top with the spinach, then dot over the cream cheese and cheddar, then the sliced eggs, then the rest of the rice.",
+      "Brush the border with egg, lay the second sheet over and press to seal. Trim, crimp the edges, brush with egg and score a pattern. Chill for 15 minutes.",
+      "Bake for 35–40 minutes until deep golden. Rest for 10 minutes before slicing."
+    ],
+    "tip": "Cook the rice until soft and squeeze the spinach really dry so the layers hold. Chew the pastry edges well.",
+    "swaps": ["Leave out the dill", "Use ricotta instead of cream cheese"],
+    "nutrients": ["protein", "calcium", "b12"],
+    "storage": {"fridgeDays": 1, "freezerMonths": 0, "batch": false, "text": "Contains rice: cool within 1 hour, fridge, and eat within 1 day. Reheat once until piping hot. Don't freeze."}
+  },
+  {
+    "id": "squash-chickpea-pastilla",
+    "title": "Squash & chickpea pastilla",
+    "meal": "dinner", "gentle": false, "time": 90, "serves": 6, "texture": "regular",
+    "summary": "A Moroccan-style round filo pie with a softly spiced squash and smooth chickpea filling, dusted with a cinnamon-sugar lattice. Nut-free.",
+    "ingredients": [
+      "800g butternut squash, peeled, deseeded and cubed",
+      "2 tbsp olive oil",
+      "1 onion, finely chopped",
+      "2 tsp ground cumin",
+      "1 tsp ground cinnamon, plus extra for dusting",
+      "1 tsp sweet paprika",
+      "400g tin chickpeas, drained",
+      "1 tbsp honey",
+      "1 lemon, juiced",
+      "2 eggs, beaten",
+      "8 sheets filo pastry",
+      "60g butter, melted",
+      "1 tbsp icing sugar"
+    ],
+    "steps": [
+      "Heat the oven to 200°C (180°C fan). Roast the squash in 1 tbsp oil for 30 minutes until very soft, then mash.",
+      "Soften the onion in the rest of the oil for 10 minutes. Add the spices for 1 minute.",
+      "Blend the chickpeas with the onion, honey and lemon juice until completely smooth, then mix with the squash and eggs. Season.",
+      "Lower the oven to 180°C (160°C fan). Brush a 23cm round tin with butter. Layer 6 filo sheets in, brushing each with butter and letting them hang over the edge.",
+      "Spoon in the filling, fold the overhanging pastry over the top, then cover with the last 2 sheets, brushed with butter and tucked in.",
+      "Bake for 35–40 minutes until golden. Turn out, dust with icing sugar and lines of cinnamon in a lattice, and cut into wedges."
+    ],
+    "tip": "Traditional pastilla has almonds; this has none. The chickpeas are blended smooth so there are no skins. Chew the crisp filo layers well.",
+    "swaps": ["Use peeled sweet potato instead of squash"],
+    "nutrients": [],
+    "storage": {"fridgeDays": 2, "freezerMonths": 1, "batch": false, "text": "Fridge for 2 days and reheat in the oven to crisp the pastry. Freeze unbaked for 1 month and bake from frozen (add 15 minutes)."}
+  },
+  {
+    "id": "festive-cheese-fondue",
+    "title": "Festive cheese fondue",
+    "meal": "dinner", "gentle": false, "time": 30, "serves": 4, "texture": "soft",
+    "summary": "A pot of smooth, melted cheese in the middle of the table for dipping soft bread, boiled potatoes and tender carrots — alcohol-free and very sociable.",
+    "ingredients": [
+      "1 garlic clove, halved",
+      "250ml apple juice",
+      "1 tbsp lemon juice",
+      "200g gruyère, grated",
+      "200g mild cheddar, grated",
+      "1 tbsp cornflour",
+      "Pinch of ground nutmeg",
+      "600g baby potatoes, peeled and boiled until tender",
+      "4 carrots, peeled, cut into chunks and boiled until very soft",
+      "1 small white baguette, cut into cubes"
+    ],
+    "steps": [
+      "Boil the peeled potatoes and carrots until very tender and keep warm.",
+      "Rub the inside of a heavy pan or fondue pot with the cut garlic, then discard it.",
+      "Toss the cheeses with the cornflour.",
+      "Warm the apple juice and lemon juice until steaming, then add the cheese a handful at a time over a low heat, stirring in a figure-of-eight, until smooth and melted. Add the nutmeg.",
+      "Bring the pot to the table on a burner (or keep it on the lowest heat) and dip the bread, potatoes and carrots with long forks."
+    ],
+    "tip": "Apple juice replaces the usual wine and kirsch. Keep the heat low so the cheese stays smooth. Peel the baby potatoes.",
+    "swaps": ["Use vegetable stock instead of apple juice for a less sweet fondue", "Dip soft gnocchi or cooked cauliflower florets"],
+    "nutrients": ["protein", "calcium", "b12"],
+    "storage": {"fridgeDays": 1, "freezerMonths": 0, "batch": false, "text": "Best eaten straight away. Leftover fondue sets firm — reheat gently with a splash of apple juice within 1 day."}
+  },
+  {
+    "id": "saffron-vegetable-paella",
+    "title": "Saffron vegetable paella",
+    "meal": "dinner", "gentle": false, "time": 55, "serves": 6, "texture": "soft",
+    "summary": "A big pan of golden saffron rice with soft peeled peppers, courgette and squash, brought to the table to share.",
+    "ingredients": [
+      "3 tbsp olive oil",
+      "1 onion, finely chopped",
+      "2 jarred roasted red peppers, skins removed, sliced",
+      "1 courgette, peeled and diced",
+      "300g butternut squash, peeled and diced small",
+      "2 garlic cloves, crushed",
+      "1 tsp sweet smoked paprika",
+      "Pinch of saffron",
+      "350g paella or risotto rice",
+      "200g passata",
+      "1.2 litres hot vegetable stock",
+      "1 lemon, cut into wedges"
+    ],
+    "steps": [
+      "Heat the oil in a large paella pan or wide frying pan. Soften the onion, squash and courgette for 10 minutes.",
+      "Add the garlic, paprika, saffron and peppers for 1 minute.",
+      "Stir in the rice, then the passata and stock. Bring to a simmer and spread evenly. Don't stir again.",
+      "Simmer for 20–25 minutes until the rice is tender and the liquid has gone. Add a splash more stock if the rice is still firm.",
+      "Cover with foil and rest for 5 minutes. Serve from the pan with lemon wedges."
+    ],
+    "tip": "Paella usually has peas, green beans and a crispy base — this version has none of them. Peppers are peeled and squash and courgette cooked soft.",
+    "swaps": ["Add cubes of firm tofu or paneer for protein"],
+    "nutrients": [],
+    "storage": {"fridgeDays": 1, "freezerMonths": 0, "batch": false, "text": "Contains rice: cool within 1 hour, fridge, and eat within 1 day. Reheat once until steaming hot. Don't freeze."}
+  },
+  {
+    "id": "giant-yorkshire-cheesy-leeks",
+    "title": "Giant Yorkshire pudding with cheesy leeks",
+    "meal": "dinner", "gentle": false, "time": 50, "serves": 4, "texture": "soft",
+    "summary": "One huge, puffed Yorkshire pudding filled with soft leeks in cheese sauce, served with onion gravy — a very British centrepiece.",
+    "ingredients": [
+      "140g plain flour",
+      "4 eggs",
+      "200ml milk",
+      "3 tbsp vegetable oil",
+      "30g butter",
+      "3 leeks, white parts only, very finely sliced",
+      "25g plain flour",
+      "300ml milk",
+      "100g cheddar, grated",
+      "1 tsp Dijon mustard",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Whisk the 140g flour, eggs and 200ml milk into a smooth batter with a pinch of salt. Rest for at least 15 minutes.",
+      "Heat the oven to 220°C (200°C fan). Put the oil in a 25cm round or square roasting tin and heat in the oven for 10 minutes until very hot.",
+      "Pour the batter into the hot oil and bake for 25–30 minutes without opening the door, until puffed and golden.",
+      "Meanwhile, cook the leeks in the butter over a low heat for 15 minutes until silky. Stir in the 25g flour, then the 300ml milk, until thick. Stir in the cheese and mustard and season.",
+      "Spoon the cheesy leeks into the middle of the Yorkshire pudding and serve straight away in wedges, with gravy."
+    ],
+    "tip": "The middle of the pudding is soft; the risen edges are crisper, so chew them well or leave the crispest tips.",
+    "swaps": ["Fill with the carrot & swede mash and gravy instead"],
+    "nutrients": ["protein", "calcium", "b12"],
+    "storage": {"fridgeDays": 1, "freezerMonths": 1, "batch": false, "text": "Best straight from the oven. The cheesy leeks keep 2 days in the fridge. Baked Yorkshire pudding freezes for 1 month — reheat at 200°C for 5–8 minutes."}
+  }
+]

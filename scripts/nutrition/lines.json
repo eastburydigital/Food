@@ -8488,5 +8488,126 @@
   "per_serving": false,
   "include": true,
   "note": ""
+ },
+ "1 large butternut squash (about 1.2kg)": {
+  "parts": [
+   {
+    "food": "butternut_squash_raw",
+    "grams": 950
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": "peeled and deseeded"
+ },
+ "1 large celeriac (about 1kg)": {
+  "parts": [
+   {
+    "food": "celeriac_raw",
+    "grams": 750
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": "after thick peeling"
+ },
+ "2 × 320g packs ready-rolled all-butter puff pastry": {
+  "parts": [
+   {
+    "food": "puff_pastry",
+    "grams": 560
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": "about 80 g trimmed off"
+ },
+ "25g plain flour": {
+  "parts": [
+   {
+    "food": "plain_flour",
+    "grams": 25
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "3 leeks, white and pale green parts only, halved lengthways and very finely sliced": {
+  "parts": [
+   {
+    "food": "leek_raw",
+    "grams": 300
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "300g spinach": {
+  "parts": [
+   {
+    "food": "spinach_raw",
+    "grams": 300
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "450g block paneer": {
+  "parts": [
+   {
+    "food": "paneer",
+    "grams": 450
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "500g butternut squash, peeled, deseeded and cubed": {
+  "parts": [
+   {
+    "food": "butternut_squash_raw",
+    "grams": 500
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "500g carrots, peeled and sliced": {
+  "parts": [
+   {
+    "food": "carrot_raw",
+    "grams": 500
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "60g butter, softened": {
+  "parts": [
+   {
+    "food": "butter",
+    "grams": 60
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
+ },
+ "90g vegetarian Italian-style hard cheese, grated": {
+  "parts": [
+   {
+    "food": "veg_italian_hard_cheese",
+    "grams": 90
+   }
+  ],
+  "per_serving": false,
+  "include": true,
+  "note": ""
  }
 }

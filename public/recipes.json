@@ -10928,5 +10928,294 @@
       "complete": true
     },
     "image": true
+  },
+  {
+    "id": "hasselback-squash-cheese-sauce",
+    "title": "Hasselback butternut squash with cheese sauce",
+    "meal": "dinner",
+    "gentle": false,
+    "time": 100,
+    "serves": 4,
+    "texture": "soft",
+    "summary": "A whole peeled butternut squash, sliced like an accordion, roasted until meltingly soft and glazed with maple and thyme, served with a silky cheese sauce.",
+    "ingredients": [
+      "1 large butternut squash (about 1.2kg)",
+      "2 tbsp olive oil",
+      "2 tbsp maple syrup",
+      "1 tsp dried thyme",
+      "25g butter",
+      "25g plain flour",
+      "300ml milk",
+      "80g cheddar, grated",
+      "Pinch of ground nutmeg",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Heat the oven to 190°C (170°C fan). Peel the squash, cut it in half lengthways and scoop out every seed.",
+      "Lay each half cut-side down. Put a wooden spoon handle either side and slice across every 3–4mm, stopping at the spoons so the base holds together.",
+      "Put in a roasting tin, brush with the oil, season, cover with foil and roast for 40 minutes.",
+      "Mix the maple syrup and thyme. Uncover the squash, brush with the glaze, letting it run between the slices, and roast for 25–30 minutes more, basting once, until a knife slides through easily.",
+      "Meanwhile, melt the butter, stir in the flour, then whisk in the milk until thick. Stir in the cheese and nutmeg and season.",
+      "Bring the squash to the table whole and serve with the cheese sauce poured over."
+    ],
+    "tip": "Covering the squash for the first part of roasting steams it so it goes soft right through, rather than crisp at the edges. Scoop out every seed.",
+    "swaps": [
+      "Use honey instead of maple syrup",
+      "Use vegetarian Italian-style hard cheese in the sauce"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 0,
+      "batch": false,
+      "text": "Fridge leftovers for 2 days and reheat covered until piping hot. Make the cheese sauce up to 2 days ahead."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 360,
+      "protein": 11,
+      "carbs": 35,
+      "sugars": 20,
+      "fat": 20,
+      "satfat": 9.4,
+      "fibre": 4.1,
+      "salt": 0.8,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "leek-potato-cheese-pithivier",
+    "title": "Leek, potato & cheddar pithivier",
+    "meal": "dinner",
+    "gentle": false,
+    "time": 105,
+    "serves": 6,
+    "texture": "regular",
+    "summary": "A tall, domed puff pastry pie scored into a spiral and baked deep golden, hiding layers of soft potato, silky leeks and melted cheddar.",
+    "ingredients": [
+      "500g potatoes, peeled and thinly sliced",
+      "30g butter",
+      "3 leeks, white and pale green parts only, halved lengthways and very finely sliced",
+      "1 garlic clove, crushed",
+      "1 tsp dried thyme",
+      "100ml double cream",
+      "150g mature cheddar, grated",
+      "2 × 320g packs ready-rolled all-butter puff pastry",
+      "1 egg, beaten"
+    ],
+    "steps": [
+      "Boil the potato slices for 6–8 minutes until just tender. Drain and cool.",
+      "Cook the leeks in the butter over a low heat for 15 minutes until silky and soft. Add the garlic, thyme and cream and bubble for 2 minutes until thick. Season and cool.",
+      "Cut a 23cm circle from one sheet of pastry and a 28cm circle from the other. Put the smaller one on a lined tray.",
+      "Layer the potatoes, leeks and cheese in a dome on the pastry, leaving a 3cm border. Brush the border with egg.",
+      "Drape the larger circle over the top, press the edges to seal and trim neatly. Brush all over with egg and score curved lines from the top down to the edge, without cutting through. Chill for 20 minutes.",
+      "Heat the oven to 200°C (180°C fan). Bake for 40–45 minutes until deep golden. Rest for 10 minutes and cut into wedges."
+    ],
+    "tip": "The filling is soft; the pastry is crisp, so cut smaller wedges and chew the edges well. Most ready-rolled puff pastry is vegetarian, but check the label.",
+    "swaps": [
+      "Add a layer of wilted, very finely chopped spinach",
+      "Use gruyère instead of cheddar"
+    ],
+    "nutrients": [
+      "protein",
+      "calcium"
+    ],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 1,
+      "batch": false,
+      "text": "Assemble a day ahead and keep chilled, or freeze unbaked for 1 month and bake from frozen (add 15 minutes). Leftovers keep 2 days in the fridge."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 690,
+      "protein": 16,
+      "carbs": 52,
+      "sugars": 4,
+      "fat": 46,
+      "satfat": 24.8,
+      "fibre": 4.4,
+      "salt": 1.3,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "whole-roast-paneer-makhani",
+    "title": "Whole roast paneer with makhani sauce",
+    "meal": "dinner",
+    "gentle": false,
+    "time": 80,
+    "serves": 4,
+    "texture": "soft",
+    "summary": "A whole block of paneer marinated in yoghurt and gentle spices, roasted until golden and served on a smooth, buttery tomato sauce — a festive centrepiece with Indian flavours.",
+    "ingredients": [
+      "450g block paneer",
+      "150g Greek yoghurt",
+      "1 tsp garam masala",
+      "1 tsp sweet paprika",
+      "½ tsp ground turmeric",
+      "1 lemon, juiced",
+      "40g butter",
+      "1 onion, finely chopped",
+      "2 garlic cloves, crushed",
+      "1 tsp grated ginger",
+      "1 tsp ground cumin",
+      "500g passata",
+      "100ml double cream",
+      "1 tsp honey",
+      "White basmati rice, to serve"
+    ],
+    "steps": [
+      "Mix the yoghurt, garam masala, paprika, turmeric and half the lemon juice. Score the paneer lightly on top, coat it all over and marinate for at least 30 minutes.",
+      "Heat the oven to 200°C (180°C fan). Put the paneer on a lined tray and roast for 25–30 minutes until golden at the edges.",
+      "Meanwhile, melt the butter and soften the onion for 10 minutes. Add the garlic, ginger and cumin for 1 minute, then the passata. Simmer for 15 minutes.",
+      "Blend the sauce until completely smooth, then stir in the cream, honey and the rest of the lemon juice. Season.",
+      "Spoon the sauce onto a platter, sit the paneer on top and slice at the table. Serve with rice."
+    ],
+    "tip": "No chilli — sweet paprika gives the colour. Blending the sauce removes the onion pieces.",
+    "swaps": [
+      "Use extra-firm tofu instead of paneer",
+      "Use coconut milk instead of cream"
+    ],
+    "nutrients": [
+      "protein",
+      "calcium"
+    ],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 3,
+      "batch": false,
+      "text": "The sauce freezes for 3 months. Roast paneer keeps 2 days in the fridge. Cook rice fresh, or cool leftover rice within 1 hour, fridge, and eat within 1 day; reheat only once."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 880,
+      "protein": 31,
+      "carbs": 63,
+      "sugars": 16,
+      "fat": 54,
+      "satfat": 34.5,
+      "fibre": 3.4,
+      "salt": 0.5,
+      "servedWith": [
+        "White basmati rice"
+      ],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "festive-layered-vegetable-terrine",
+    "title": "Festive layered vegetable terrine",
+    "meal": "dinner",
+    "gentle": false,
+    "time": 120,
+    "serves": 8,
+    "texture": "soft",
+    "summary": "A striking terrine of smooth orange carrot, green spinach and golden squash layers, set with eggs and cheese and sliced to show the stripes.",
+    "ingredients": [
+      "500g carrots, peeled and sliced",
+      "500g butternut squash, peeled, deseeded and cubed",
+      "300g spinach",
+      "6 eggs",
+      "150g ricotta",
+      "90g vegetarian Italian-style hard cheese, grated",
+      "150ml double cream",
+      "Pinch of ground nutmeg",
+      "Butter for greasing",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Heat the oven to 170°C (150°C fan). Butter and line a 900g (2lb) loaf tin with baking paper.",
+      "Boil the carrots and squash separately until very soft, about 15–20 minutes. Drain well. Wilt the spinach and squeeze out every bit of water.",
+      "Blend each vegetable separately until smooth. Into each purée, mix 2 eggs, 50g ricotta, 30g cheese and 50ml cream. Add nutmeg to the spinach and season all three.",
+      "Pour the carrot mix into the tin, then gently spoon the spinach mix on top, then the squash mix.",
+      "Cover with foil, stand the tin in a roasting tin and pour in hot water halfway up. Bake for 1 hour 15 minutes until set.",
+      "Cool for 20 minutes, then turn out and cut into thick slices with a sharp knife. Serve warm or at room temperature with the onion gravy."
+    ],
+    "tip": "Every layer is blended smooth and set like a soft custard, so it's very gentle to eat. Squeezing the spinach dry stops the layers running.",
+    "swaps": [
+      "Use peeled sweet potato instead of squash"
+    ],
+    "nutrients": [
+      "protein",
+      "calcium",
+      "b12"
+    ],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 0,
+      "batch": false,
+      "text": "Make the day before: cool, wrap and fridge for up to 2 days. Slice cold and warm gently, or serve at room temperature. Don't freeze."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 270,
+      "protein": 13,
+      "carbs": 12,
+      "sugars": 9,
+      "fat": 20,
+      "satfat": 10.8,
+      "fibre": 3.5,
+      "salt": 0.8,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
+  },
+  {
+    "id": "whole-roast-celeriac-garlic-butter",
+    "title": "Whole roast celeriac with garlic & thyme butter",
+    "meal": "dinner",
+    "gentle": false,
+    "time": 135,
+    "serves": 4,
+    "texture": "soft",
+    "summary": "A whole celeriac, peeled and slow-roasted until tender and golden, basted with garlic and thyme butter and carved at the table like a roast.",
+    "ingredients": [
+      "1 large celeriac (about 1kg)",
+      "60g butter, softened",
+      "2 garlic cloves, crushed",
+      "1 tsp dried thyme",
+      "1 lemon, zested",
+      "1 tbsp olive oil",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Heat the oven to 180°C (160°C fan). Peel the celeriac thickly with a knife, removing all the knobbly skin and roots.",
+      "Mix the butter, garlic, thyme and lemon zest. Rub the celeriac with the oil and half the butter and season well.",
+      "Wrap loosely in foil and roast for 1 hour 30 minutes, until a knife slides into the centre easily.",
+      "Unwrap, dot with the rest of the butter and roast uncovered for 20–30 minutes, basting twice, until golden.",
+      "Rest for 5 minutes, then carve into thick slices and spoon over the buttery juices."
+    ],
+    "tip": "Roasting in foil first steams the celeriac until it's soft all the way through. Peel thickly so no tough skin is left.",
+    "swaps": [
+      "Brush with a little seedless jam for a sticky glaze at the end"
+    ],
+    "nutrients": [],
+    "storage": {
+      "fridgeDays": 2,
+      "freezerMonths": 0,
+      "batch": false,
+      "text": "Fridge leftovers for 2 days. Reheat slices in a pan with a little butter."
+    },
+    "occasion": "christmas",
+    "nutrition": {
+      "kcal": 190,
+      "protein": 3,
+      "carbs": 5,
+      "sugars": 4,
+      "fat": 16,
+      "satfat": 8.5,
+      "fibre": 7.2,
+      "salt": 0.9,
+      "servedWith": [],
+      "complete": true
+    },
+    "image": true
   }
 ]
